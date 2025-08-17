@@ -6,6 +6,6 @@
 **File Structure:** We adopted a **feature-based file organization** to improve maintainability and scalability. This approach groups all related files for a specific feature into a single directory. The main folders are `lib/core` for shared services and `lib/features` for distinct application features.
 
 **Dependencies:**
-`flutter_map:` _For displaying interactive maps._
-`latlong2:` _For handling geographic coordinates and distance calculations._
-`shared_preferences:` _For storing route data persistently on the device._
+* `flutter_map:` _For displaying interactive maps._
+* `latlong2:` _For handling geographic coordinates and distance calculations._
+* `shared_preferences:` _For storing route data persistently on the device._

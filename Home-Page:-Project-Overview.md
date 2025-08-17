@@ -10,7 +10,7 @@
 
 ***
 
-Team Members:
+**Team Members:**
 * Luiz Angelo Ropero - _Project Lead & Quality Assurance_
 * Shan Harvey Arcuino - _Data Modeling & Backend Logic_
 * Christine Francoise Gurango - _UI/UX Design & Frontend_ 

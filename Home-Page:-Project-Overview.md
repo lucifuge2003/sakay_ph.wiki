@@ -16,4 +16,6 @@
 * Christine Francoise Gurango - _UI/UX Design & Frontend_ 
 * Alexia John Pamintuan - _Map Implementation & Algorithms_
 
+***
+
 **Current Status:** Phase 1 - Foundation & Setup In Progress. We are currently still setting up our foundation and organizing the workflow for our project. 

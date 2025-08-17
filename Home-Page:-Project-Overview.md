@@ -1,5 +1,7 @@
 ### Project Title: Sakay.ph Jeepney App
 
+***
+
 **Mission Statement:** To develop a functional and user-friendly mobile application that helps commuters in Angeles City, Philippines, find and navigate local jeepney routes using an on-device, self-contained database.
 
 ### Key Features:

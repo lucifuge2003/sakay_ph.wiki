@@ -4,7 +4,7 @@
 1. **Get latest code:** Run `git pull` on the `main` branch.
 2. **Create a new branch:** Use a descriptive name like `feature/list-ui` for new tasks.
 3. **Work & Commit:** Make small, logical commits with clear messages.
-4. **Push: **Push the new branch to GitHub.
+4. **Push:** Push the new branch to GitHub.
 5. **Pull Request (PR):** Open a PR to merge your branch into `main`. _**At least one other group member must review and approve the code before merging.**_
 
 **Commit Message Convention:** We use a simple convention: `[type]: [short description]`.

@@ -9,9 +9,9 @@
 * **Route Recommendation:** (Optional Challenge) Recommends the best route based on a user-selected destination.
 
 Team Members:
-Luiz Angelo Ropero - Project Lead & Quality Assurance
-Shan Harvey Arcuino - Data Modeling & Backend Logic
-Christine Francoise Gurango - UI/UX Design & Frontend 
-Alexia John Pamintuan - Map Implementation & Algorithms
+> Luiz Angelo Ropero - Project Lead & Quality Assurance
+> Shan Harvey Arcuino - Data Modeling & Backend Logic
+> Christine Francoise Gurango - UI/UX Design & Frontend 
+> Alexia John Pamintuan - Map Implementation & Algorithms
 
 **Current Status:** Phase 1 - Foundation & Setup In Progress. We are currently still setting up our foundation and organizing the workflow for our project. 

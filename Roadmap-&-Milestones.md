@@ -1,4 +1,4 @@
-### Phase 1: Foundation (August 18, 2025 - End Date)
+### Phase 1: Foundation (August 18, 2025 - August 21, 2025)
 * **Goal:** Establish the core project structure, dependencies, and data management.
 * **Milestones:**
      1. **GitHub Repository & Initial Setup:** Project repository created, members added, and initial Flutter project is pushed.

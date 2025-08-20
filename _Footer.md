@@ -1,0 +1,1 @@
+_This document is a living guide for our team's development practices and architecture. We will continue to update it as our project evolves._

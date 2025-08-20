@@ -17,7 +17,7 @@
 **Team Members:**
 * Luiz Angelo Ropero - _Project Lead, Core Navigation and Data Architecture_
 * Shan Harvey Arcuino - _UI/UX Design and Visual Assets_
-* Christine Francoise Gurango - _ Frontend Developer_ 
+* Christine Francoise Gurango - _Frontend Developer_ 
 * Alexia John Pamintuan - _Quality Assurance and Visual Integration_
 
 ***

@@ -2,7 +2,7 @@
 * **Goal:** Establish the core project structure, dependencies, and data management.
 * **Milestones:**
      1. **GitHub Repository & Initial Setup:** Project repository created, members added, and initial Flutter project is pushed.
-     2. **Data Models & Repository:** The `JeepneyRoute` and `JeepneyStop` data models are created. The `JeepneyRoutesRepository` is implemented to retrieve data from a local mock data source, ensuring offline functionality.
+     2. **Data Models & Repository:** The `JeepneyRoute` data model was created. The `JeepneyRoutesRepository` is implemented to retrieve data from a local mock data source, ensuring offline functionality.
 
 
 ### Phase 2: Core Features (Start Date - End Date)

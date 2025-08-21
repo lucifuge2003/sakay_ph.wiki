@@ -1,5 +1,5 @@
 **App Architecture:** We are following a simplified **Model-View-ViewModel (MVVM)** pattern keep our code organized and easy to maintain.
-* **Model:** The data layer, consisting of our `JeepneyRoute` and `JeepneyStop` classes and the `JeepneyRoutesRepository`.
+* **Model:** The data layer, consisting of our `JeepneyRoute` class and the `JeepneyRoutesRepository`.
 * **View:** The UI layer, comprised of our `routes_list_page.dart` and` routes_map_page.dart` widgets.
 * **ViewModel (State):** The logic that manages the UI state and interacts with the repository. This is handled by a state management approach using the `Provider` package.
 

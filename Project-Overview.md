@@ -2,7 +2,7 @@
 
 ***
 
-**Mission Statement:** To develop a functional and user-friendly mobile application that helps commuters in Angeles City, Philippines, find and navigate local jeepney routes using a **local, mock data source**.
+**Mission Statement:** To develop a functional and user-friendly mobile application that helps commuters in Angeles City, Philippines, find and navigate local jeepney routes using a **local data**.
 
 ### Key Features:
 * **Jeepney Routes Map:** Interactive map to visualize all routes.
